@@ -1,0 +1,64 @@
+/* ===== Footer (Light Theme) ===== */
+.footer {
+  background-color: #f9fafb; /* nền sáng */
+  color: #1c79c5;
+  padding: 40px 0;
+  margin-top: 50px;
+  font-size: 14px;
+  border-top: 1px solid #1a62c7;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 25px;
+}
+
+.footer-section h4 {
+  color: #007bff; /* xanh nhấn thương hiệu */
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #1b76bb;
+  text-decoration: none;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.footer-section ul li a:hover {
+  color: #007bff;
+  transform: translateX(3px);
+}
+
+.footer-bottom {
+  border-top: 1px solid #ddd;
+  text-align: center;
+  padding-top: 18px;
+  margin-top: 15px;
+  color: #2184b9;
+  font-size: 13px;
+}
+
+.footer-bottom span {
+  color: #007bff;
+  font-weight: 600;
+}

@@ -1,0 +1,93 @@
+/* app/assets/css/company-panel.css */
+/* ĐẸP – SẠCH – CHUYÊN NGHIỆP – KHÔNG KÌ NỮA! */
+
+.company-wrapper { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem; }
+
+.page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 3px solid #667eea;
+    display: inline-block;
+}
+
+/* Card chung */
+.card { border: none; border-radius: 16px; box-shadow: 0 8px 25px rgba(0,0,0,0.1); transition: all 0.3s ease; }
+.card:hover { transform: translateY(-8px); box-shadow: 0 15px 35px rgba(0,0,0,0.15); }
+
+/* Dashboard - Tin tuyển dụng */
+.job-item {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+.job-item:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(0,0,0,0.15); }
+
+.job-item .title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+.job-item .salary {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #00c853;
+}
+.job-item .salary-range { color: #fb8c00; }
+.job-item .salary-negotiate { color: #9c27b0; font-weight: 700; }
+
+.job-item .meta { color: #666; font-size: 0.95rem; margin: 0.5rem 0; }
+
+/* Form tạo/sửa tin */
+.form-container { max-width: 850px; margin: 0 auto; }
+.form-card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 35px rgba(0,0,0,0.12); }
+.form-header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 2.5rem 2rem;
+    text-align: center;
+}
+.form-header h3 { font-size: 2.2rem; font-weight: 800; margin: 0; }
+.form-body { padding: 3rem; background: #f8f9fa; }
+
+.form-control, .form-control-lg {
+    border-radius: 12px;
+    border: 2px solid #e2e8f0;
+    padding: 0.9rem 1.2rem;
+    font-size: 1rem;
+}
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.25rem rgba(102,126,234,0.15);
+}
+
+/* Bảng ứng viên */
+.applicants-table thead {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    color: white;
+}
+.applicants-table th, .applicants-table td { padding: 1rem; vertical-align: middle; }
+.applicants-table tbody tr:hover { background: #f0f4ff; }
+
+/* Nút chung */
+.btn-primary, .btn-success, .btn-warning {
+    border-radius: 12px;
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+}
+.btn-outline-primary, .btn-outline-warning, .btn-outline-danger {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-title { font-size: 1.7rem; }
+    .form-body { padding: 2rem 1.5rem; }
+    .job-item:hover { transform: none; }
+}
